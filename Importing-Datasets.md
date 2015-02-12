@@ -1,4 +1,3 @@
-# Importing Datasets
 To use your dataset with CN24, you need to prepare two things:
 
 ## 1. Dataset configuration
