@@ -2,7 +2,7 @@ Welcome to the CN24 wiki!
 
 To get started, see the following articles:
 
-1. Building CN24
+1. [Building CN24](https://github.com/cvjena/cn24/wiki/Building-CN24)
 2. [Importing Datasets](https://github.com/cvjena/cn24/wiki/Importing-Datasets)
 3. Specifying an Architecture
 4. Training a Network
