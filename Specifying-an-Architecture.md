@@ -51,3 +51,60 @@ nonlinearity layer:
 ?sigm
 ?tanh
 ```
+
+### Special layers
+#### Spatial prior
+During the research for our paper [Convolutional Patch Networks with Spatial Prior for Road Detection and
+Urban Scene Understanding](http://hera.inf-cv.uni-jena.de:6680/pdf/Brust15:CPN.pdf) we found that adding
+spatial context in form of coordinates improves segmentation performance for certain tasks.
+The spatial prior layer adds two feature maps, one for the horizontal and one for the vertical pixel coordinates. Use the following command to add a spatial prior layer:
+```
+?spatialprior
+```
+
+## Hyperparameters
+The default hyperparameters used during training can be overridden in the configuration file. This is
+recommended, because optimal hyperparameters are highly dependent on the architecture and training data.
+The following is an example section containing the default values:
+```
+l1=0.001
+l2=0.0005
+lr=0.0001
+gamma=0.003
+momentum=0.9
+exponent=0.75
+iterations=500
+```
+
+## Example
+This is one of the configurations used for road detection on the KITTI dataset. You can use this
+example as a starting point for your own configurations:
+```
+# Sample CNN for KITTI Dataset
+
+# Network configuration
+?convolutional kernels=12 size=7x7
+?maxpooling size=2x2
+?relu
+
+?convolutional size=5x5 kernels=6
+?relu
+
+?convolutional size=5x5 kernels=48
+?relu
+
+?fullyconnected neurons=192
+?relu
+
+?fullyconnected neurons=(o)
+?output
+
+# Learning settings
+l1=0.001
+l2=0.0005
+lr=0.0001
+gamma=0.003
+momentum=0.9
+exponent=0.75
+iterations=500
+``` 
