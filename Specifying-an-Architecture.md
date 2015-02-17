@@ -44,3 +44,10 @@ using the following command:
 ```
 
 ### Nonlinearities
+CN24 supports the most common nonlinear activation functions. Use one of the following commands to add a
+nonlinearity layer:
+```
+?relu
+?sigm
+?tanh
+```
