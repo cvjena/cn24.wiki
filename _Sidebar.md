@@ -3,4 +3,5 @@
 2. [Importing Datasets](https://github.com/cvjena/cn24/wiki/Importing-Datasets)
 3. Specifying an Architecture
 4. Training a Network
+
 ## [Licensing](https://github.com/cvjena/cn24/blob/master/LICENSE)
