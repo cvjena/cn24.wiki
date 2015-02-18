@@ -4,7 +4,7 @@ To use your dataset with CN24, you need to prepare two things:
 To import a dataset, CN24 needs to know how many classes your dataset
 contains and what their names are. This information is supplied in a
 dataset configuration file (ending: *.set*). Start with an empty file
-and add the following:
+(let's call it `dataset_config.set`) and add the following:
 
 ```
 classes=3
@@ -56,7 +56,7 @@ for corresponding image and label files.
 From a shell, run the _makeTensorStream_ utility to convert your
 data to the Tensor Stream format:
 ``` bash
-makeTensorStream dataset.set imagelist_path images/ labellist_path labels/ DATASET_TRAIN.Tensor
+makeTensorStream dataset_config.set imagelist_path images/ labellist_path labels/ DATASET_TRAIN.Tensor
 ```
 
 This will create a file "DATASET\_TRAIN.Tensor" in the working directory.
