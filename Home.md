@@ -17,6 +17,7 @@ Read this users guide if you want to work with CN24 professionally:
 See these articles for detailed explanations on specific topics:
 
 * [Hyperparameters](https://github.com/cvjena/cn24/wiki/Hyperparameters)
+* [Scripting](https://github.com/cvjena/cn24/wiki/Scripting)
 
 ## Licensing
 CN24 is available under a 3-clause BSD license. See [LICENSE](https://github.com/cvjena/cn24/blob/master/LICENSE) for details.
