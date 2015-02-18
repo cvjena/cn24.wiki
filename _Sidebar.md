@@ -7,4 +7,6 @@
 3. [Specifying an Architecture](https://github.com/cvjena/cn24/wiki/Specifying-an-Architecture)
 4. [Training a Network](https://github.com/cvjena/cn24/wiki/Training-a-Network)
 
+## Reference
+* [Hyperparameters](https://github.com/cvjena/cn24/wiki/Hyperparameters)
 ## [Licensing](https://github.com/cvjena/cn24/blob/master/LICENSE)
