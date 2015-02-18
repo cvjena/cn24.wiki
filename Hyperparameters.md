@@ -33,6 +33,12 @@ configuration.
 * `q`, an exponent that determines the shape of the variable learning rate curve. Use `exponent=` in the
 network configuration.
 
+CN24 also uses _momentum learning_. A fraction of the previous learning step is added to every step for
+faster convergence. Use the `momentum` config entry to change this behaviour:
+```
+momentum=0.9
+```
+
 ## Regularization
 CN24 supports both L1 and L2 regularization. See the following example for a configuration that enables
 regularization:
