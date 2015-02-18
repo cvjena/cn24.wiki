@@ -1,6 +1,6 @@
 After creating the dataset configuration and the network architecture, training can now begin.
 Start the *trainNetwork* utility from the command line:
-```bash
+```
 ./trainNetwork dataset.set network.net
 ```
 
@@ -9,3 +9,5 @@ the command prompt will appear:
 ```
  >
 ```
+
+## Training and Testing
