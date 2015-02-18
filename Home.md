@@ -1,8 +1,13 @@
 Welcome to the CN24 wiki!
 
-To get started, see the following articles:
-
+## Users Guide
 1. [Building CN24](https://github.com/cvjena/cn24/wiki/Building-CN24)
 2. [Importing Datasets](https://github.com/cvjena/cn24/wiki/Importing-Datasets)
 3. [Specifying an Architecture](https://github.com/cvjena/cn24/wiki/Specifying-an-Architecture)
 4. [Training a Network](https://github.com/cvjena/cn24/wiki/Training-a-Network)
+
+## Licensing
+CN24 is available under a 3-clause BSD license. See [LICENSE](https://github.com/cvjena/cn24/blob/master/LICENSE) for details.
+If you use CN24 for research, please cite our paper
+[Convolutional Patch Networks with Spatial Prior for Road Detection and
+Urban Scene Understanding](http://hera.inf-cv.uni-jena.de:6680/pdf/Brust15:CPN.pdf).
