@@ -1,3 +1,25 @@
+## Training data
+CN24 can process both parallel and sequential minibatches. To train a minibatch of a certain size in parallel,
+a corresponding minimum amount of memory is required. If your training requires larger minibatches, you can
+use sequential minibatches to accumulate the gradients of multiple parallel minibatches, updating the weights
+after they are processed. Mathematically, parallel and sequential minibatches produce the exact same results.
+
+This mostly affects GPU training. For a specific GPU and network architecture, find the largest parallel
+batch size so that the VRAM is not completely full. Adjust the sequential batch size for your training needs.
+
+The effective batch size is the product of the sequential and the parallel batch size. Use the following
+configuration entries to specify the batch sizes:
+```
+sbatchsize=10
+pbatchsize=2
+```
+This will result in minibatches of 20 samples.
+
+An *epoch* is a specific amount of minibatches. Set this value using the `iterations` entry:
+```
+iterations=100
+```
+
 ## Learning Rate
 CN24 uses a variable learning rate during training. The formula used is the following:
 
