@@ -1,4 +1,4 @@
-## Training data
+## Training Data and Batches
 CN24 can process both parallel and sequential minibatches. To train a minibatch of a certain size in parallel,
 a corresponding minimum amount of memory is required. If your training requires larger minibatches, you can
 use sequential minibatches to accumulate the gradients of multiple parallel minibatches, updating the weights
