@@ -56,7 +56,7 @@ for corresponding image and label files.
 From a shell, run the _makeTensorStream_ utility to convert your
 data to the Tensor Stream format:
 ``` bash
-makeTensorStream dataset.set image_filename images/ label_filenames labels/ DATASET_TRAIN.Tensor
+makeTensorStream dataset.set imagelist_path images/ labellist_path labels/ DATASET_TRAIN.Tensor
 ```
 
 This will create a file "DATASET\_TRAIN.Tensor" in the working directory.
