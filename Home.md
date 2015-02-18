@@ -5,12 +5,14 @@ If you want to get started quickly, check out an example:
 * [Road Detection Example](https://github.com/cvjena/cn24/wiki/Road-Detection-Example)
 
 ## Users Guide
+Read this users guide if you want to work with CN24 professionally:
 1. [Building CN24](https://github.com/cvjena/cn24/wiki/Building-CN24)
 2. [Importing Datasets](https://github.com/cvjena/cn24/wiki/Importing-Datasets)
 3. [Specifying an Architecture](https://github.com/cvjena/cn24/wiki/Specifying-an-Architecture)
 4. [Training a Network](https://github.com/cvjena/cn24/wiki/Training-a-Network)
 
 ## Reference Articles
+See these articles for detailed explanations on specific topics:
 * [Hyperparameters](https://github.com/cvjena/cn24/wiki/Hyperparameters)
 
 ## Licensing
