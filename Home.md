@@ -10,6 +10,9 @@ If you want to get started quickly, check out an example:
 3. [Specifying an Architecture](https://github.com/cvjena/cn24/wiki/Specifying-an-Architecture)
 4. [Training a Network](https://github.com/cvjena/cn24/wiki/Training-a-Network)
 
+## Reference Articles
+* [Hyperparameters](https://github.com/cvjena/cn24/wiki/Hyperparameters)
+
 ## Licensing
 CN24 is available under a 3-clause BSD license. See [LICENSE](https://github.com/cvjena/cn24/blob/master/LICENSE) for details.
 If you use CN24 for research, please cite our paper
