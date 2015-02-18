@@ -78,6 +78,9 @@ sbatchsize=4
 pbatchsize=4
 ```
 
+Please read the reference article on [hyperparameters](https://github.com/cvjena/cn24/wiki/Hyperparameters)
+for more information.
+
 ## Example
 This is one of the configurations used for road detection on the KITTI dataset. You can use this
 example as a starting point for your own configurations:
