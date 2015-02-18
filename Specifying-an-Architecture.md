@@ -74,6 +74,8 @@ gamma=0.003
 momentum=0.9
 exponent=0.75
 iterations=500
+sbatchsize=4
+pbatchsize=4
 ```
 
 ## Example
