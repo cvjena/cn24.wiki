@@ -1,5 +1,8 @@
 Welcome to the CN24 wiki!
 
+If you want to get started quickly, read this short article:
+* [Road Detection Example](https://github.com/cvjena/cn24/wiki/Road-Detection-Example)
+
 ## Users Guide
 1. [Building CN24](https://github.com/cvjena/cn24/wiki/Building-CN24)
 2. [Importing Datasets](https://github.com/cvjena/cn24/wiki/Importing-Datasets)
