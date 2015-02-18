@@ -21,14 +21,15 @@ CN24 repository:
 git clone https://github.com/cvjena/cn24.git
 ```
 
-Create a build directory and run CMake:
+Create a build directory, switch to it and run CMake:
 
 ```bash
 mkdir build
+cd build
 cmake path/to/cn24
 ```
 
-Take a moment and run ccmake to see all the available build options. We highly recommend selecting
+Take a moment and run ccmake (or cmake-gui) to see all the available build options. We highly recommend selecting
 at least the libpng and/or libjpeg options:
 ```bash
 ccmake .
