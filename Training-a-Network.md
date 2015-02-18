@@ -17,9 +17,28 @@ To train the network for a number of epochs (one epoch is the number of iteratio
 ```
  > train epochs=1
 ```
+
 You can omit the `epochs` parameter if you want to train for one epoch only. CN24 will report performance data
 for every epoch, but you may want to validate the training by iterating through the validation dataset. To do
 this, use the `test` command:
 ```
  > test
 ```
+
+If you want to take a break or the training is complete, you can save the current weights using the `save` command:
+```
+ > save file=work.Tensor
+```
+
+### Fine-tuning
+Training a network from scratch takes a very long time. For complex datasets, it can take tens of hours.
+Fine-tuning a pre-trained model can save time because the weights of the early layers may be appropriate
+for many different tasks.
+Load a pre-trained model using the `load` command:
+```
+ > load file=work.Tensor last_layer=10
+```
+If the model you are loading has a different architecture in later layers, you can use the `last_layer`
+parameter to specify the *layer id* of the last layer that should load its weights
+from the file. The *layer id* is the internal number of the layer. Examine the output of *trainNetwork* to
+find the correct value.
