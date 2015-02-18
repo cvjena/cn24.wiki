@@ -1,5 +1,6 @@
 Welcome to the CN24 wiki!
 
+## Quickstart
 If you want to get started quickly, check out an example:
 * [Road Detection Example](https://github.com/cvjena/cn24/wiki/Road-Detection-Example)
 
