@@ -9,5 +9,6 @@
 
 ## Reference
 * [Hyperparameters](https://github.com/cvjena/cn24/wiki/Hyperparameters)
+* [Scripting](https://github.com/cvjena/cn24/wiki/Scripting)
 
 ## [Licensing](https://github.com/cvjena/cn24/blob/master/LICENSE)
