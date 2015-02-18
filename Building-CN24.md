@@ -28,6 +28,12 @@ mkdir build
 cmake path/to/cn24
 ```
 
+Take a moment and run ccmake to see all the available build options. We highly recommend selecting
+at least the libpng and/or libjpeg options:
+```bash
+ccmake .
+```
+
 Run your preferred build tool, for example:
 ```
 make
