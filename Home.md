@@ -4,6 +4,7 @@ Welcome to the CN24 wiki!
 If you want to get started quickly, check out an example:
 
 * [Road Detection Example](https://github.com/cvjena/cn24/wiki/Road-Detection-Example)
+* [Urban Scene Understanding Example](https://github.com/cvjena/cn24/wiki/Urban-Scene-Understanding-Example)
 
 ## Users Guide
 Read this users guide if you want to work with CN24 professionally:
