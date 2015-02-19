@@ -12,4 +12,4 @@ $ ./classifyImage labelmefacade.set labelmefacade.net lmf_pretrained.Tensor samp
 ```
 
 If everything worked correctly, your output should look like this:
-![Sample 3](http://clrokr.github.io/clpublic/output3.jpg)
+![Sample 3](http://clrokr.github.io/clpublic/output3.png)
