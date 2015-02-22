@@ -50,7 +50,7 @@ alternate between two Tensor Streams: one for training and one for
 validation. 
 
 First, collect your training images and labels. Create a file that
-contains one image filename per line. The create another file that
+contains one image filename per line. Furthermore, create another file that
 contains one label filename per line, using matching line numbers
 for corresponding image and label files.
 From a shell, run the _makeTensorStream_ utility to convert your
@@ -64,7 +64,7 @@ Repeat this procedure for your validation data.
 
 _Note:_ If you compile CN24 with the *CN24_BUILD_GUI* CMake build option,
 you can use the _tensorTool_ utility to view the Tensor Streams. This
-allows you verify the import.
+allows you to verify the import.
 
 ## 3. Completing the dataset
 CN24 needs to know where to find the Tensor Streams. Add the following
