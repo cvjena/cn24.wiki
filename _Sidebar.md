@@ -9,6 +9,7 @@
 4. [Training a Network](https://github.com/cvjena/cn24/wiki/Training-a-Network)
 
 ## Reference
+* [Hybrid Training](https://github.com/cvjena/cn24/wiki/Hybrid-Training)
 * [Hyperparameters](https://github.com/cvjena/cn24/wiki/Hyperparameters)
 * [Scripting](https://github.com/cvjena/cn24/wiki/Scripting)
 
