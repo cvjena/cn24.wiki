@@ -17,6 +17,7 @@ Read this users guide if you want to work with CN24 professionally:
 ## Reference Articles
 See these articles for detailed explanations on specific topics:
 
+* [Hybrid Training](https://github.com/cvjena/cn24/wiki/Hybrid-Training)
 * [Hyperparameters](https://github.com/cvjena/cn24/wiki/Hyperparameters)
 * [Scripting](https://github.com/cvjena/cn24/wiki/Scripting)
 
