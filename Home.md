@@ -21,6 +21,8 @@ See these articles for detailed explanations on specific topics:
 * [Hyperparameters](https://github.com/cvjena/cn24/wiki/Hyperparameters)
 * [Scripting](https://github.com/cvjena/cn24/wiki/Scripting)
 
+## [Changelog](https://github.com/cvjena/cn24/wiki/Changelog)
+
 ## Licensing
 CN24 is available under a 3-clause BSD license. See [LICENSE](https://github.com/cvjena/cn24/blob/master/LICENSE) for details.
 If you use CN24 for research, please cite our paper
