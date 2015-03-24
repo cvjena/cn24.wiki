@@ -3,6 +3,7 @@ This page collects all the "official" changes to CN24 in chronological order.
 **CN24 v1.2.0** *not released yet*
 * Added dropout implementation
 * Changed weight update formula, now independent of batch size
+* Fixed slightly offset localized error function when using patchwise training
 
 **CN24 v1.1.1**
 * Fix float parsing bug in ConfigParsing
