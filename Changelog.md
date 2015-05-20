@@ -4,7 +4,10 @@ This page collects all the "official" changes to CN24 in chronological order.
 * Added dropout implementation
 * Changed weight update formula, now independent of batch size
 * Fixed slightly offset localized error function when using patchwise training
-* Changed image size compensation method, hyperparameters are now comparable between FCN and patch training.
+* Changed image size compensation method, hyperparameters are now comparable between FCN and patch training
+* Fixed a bug that caused the first testing sample to be skipped
+* CN24 now displays the current branch and commit SHA1 on startup
+* Added support for Intel OpenCL SDK
 
 **CN24 v1.1.1**
 * Fix float parsing bug in ConfigParsing
