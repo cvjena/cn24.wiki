@@ -20,6 +20,7 @@ See these articles for detailed explanations on specific topics:
 * [Hybrid Training](https://github.com/cvjena/cn24/wiki/Hybrid-Training)
 * [Hyperparameters](https://github.com/cvjena/cn24/wiki/Hyperparameters)
 * [Scripting](https://github.com/cvjena/cn24/wiki/Scripting)
+* [OpenCL Configuration](https://github.com/cvjena/cn24/wiki/OpenCL-Configuration)
 
 ## [Changelog](https://github.com/cvjena/cn24/wiki/Changelog)
 
