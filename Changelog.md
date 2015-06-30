@@ -1,5 +1,13 @@
 This page collects all the "official" changes to CN24 in chronological order.
 
+**CN24 v1.2.2**
+* Init: Fixed wrong delete operator, restricted OpenCL context to device
+* Init: Fixed conditional includes
+
+**CN24 v1.2.1**
+* Enhanced OpenCL kernel search locations
+* Made OpenCL platform and device configurable
+
 **CN24 v1.2.0**
 * Added dropout implementation
 * Changed weight update formula, now independent of batch size
