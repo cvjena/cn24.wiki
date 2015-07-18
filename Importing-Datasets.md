@@ -72,7 +72,7 @@ lines to your dataset configuration file to specify the locations:
 
 ```
 training=~/dataset/DATASET_TRAIN.Tensor
-testing~/dataset/DATASET_TEST.Tensor
+testing=~/dataset/DATASET_TEST.Tensor
 ```
 
 Your dataset is now ready for use with CN24!
