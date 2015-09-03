@@ -6,6 +6,7 @@ This page collects all the "official" changes to CN24 in chronological order.
 * Performance improvements
 * Network is now represented as a graph for increased flexibility
 * Debug messages are now suppressed by default
+* Several bug fixes
 * trainNetwork: New command to output network structure as GraphViz file
 * trainNetwork: New command 
 * TensorMath: OpenCL code path now uses clBLAS
