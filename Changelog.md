@@ -1,5 +1,17 @@
 This page collects all the "official" changes to CN24 in chronological order.
 
+**CN24 v1.3.0 (not released yet)**
+* Added QuickProp optimization algorithm
+* New advanced max-pooling layer
+* Performance improvements
+* Network is now represented as a graph for increased flexibility
+* Debug messages are now suppressed by default
+* trainNetwork: New command to output network structure as GraphViz file
+* trainNetwork: New command 
+* TensorMath: OpenCL code path now uses clBLAS
+* ConvolutionLayer: Now supports stride, padding and grouping
+
+
 **CN24 v1.2.2**
 * Init: Fixed wrong delete operator, restricted OpenCL context to device
 * Init: Fixed conditional includes
