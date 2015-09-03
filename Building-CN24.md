@@ -10,7 +10,7 @@ Older versions will probably work as long as they support the C++11 features
 used by CN24. All other dependencies are optional. Optional dependencies include:
 * _libjpeg_ and _libpng_ to read .jpg and .png files
 * _Intel MKL_, _AMD ACML_ or _ATLAS_ for faster calculations
-* _OpenCL_ for GPU acceleration
+* _OpenCL_ and _clBLAS_ for GPU acceleration
 * _GTK+ 3_ for GUI utilities
 
 ## Building CN24
