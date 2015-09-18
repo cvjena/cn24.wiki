@@ -27,6 +27,11 @@ This is the number of feature maps coming out of the layer.
 _Note:_ Using odd numbers in the _size_ parameter is preferred because it leads to receptive fields with
 even dimensions which are easier to process. However, this is not enforced by CN24.
 
+There are advanced options similar to the ones provided by Caffe:
+```
+?convolutional size=5x5 kernels=8 group=2 stride=2x2
+```
+
 There is a special command for convolutional layers with 1x1 kernels:
 ```
 ?fullyconnected neurons=100
