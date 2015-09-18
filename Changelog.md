@@ -1,6 +1,6 @@
 This page collects all the "official" changes to CN24 in chronological order.
 
-**CN24 v1.3.0 (not released yet)**
+**CN24 v1.3.0**
 * Added QuickProp optimization algorithm
 * New advanced max-pooling layer
 * Performance improvements
