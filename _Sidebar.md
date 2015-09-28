@@ -14,5 +14,6 @@
 * [Scripting](https://github.com/cvjena/cn24/wiki/Scripting)
 * [OpenCL Configuration](https://github.com/cvjena/cn24/wiki/OpenCL-Configuration)
 
+## [FAQ](https://github.com/cvjena/cn24/wiki/FAQ)
 ## [Changelog](https://github.com/cvjena/cn24/wiki/Changelog)
 ## [Licensing](https://github.com/cvjena/cn24/blob/master/LICENSE)
