@@ -1,5 +1,11 @@
 This page collects all the "official" changes to CN24 in chronological order.
 
+**CN24 v1.3.2**
+* Fixed a bug that prevented loss sampling from working on OpenCL platforms
+
+**CN24 v1.3.1**
+* Improved startup times by memory mapping the dataset on supported systems (Linux,OS X)
+
 **CN24 v1.3.0**
 * Added QuickProp optimization algorithm
 * New advanced max-pooling layer
