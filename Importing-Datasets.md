@@ -56,11 +56,14 @@ for corresponding image and label files.
 From a shell, run the _makeTensorStream_ utility to convert your
 data to the Tensor Stream format:
 ``` bash
-makeTensorStream dataset_config.set imagelist_path images/ labellist_path labels/ DATASET_TRAIN.Tensor
+makeTensorStream dataset_config.set imagelist_path images/ labellist_path labels/ DATASET_TRAIN.Tensor false
 ```
 
 This will create a file "DATASET\_TRAIN.Tensor" in the working directory.
 Repeat this procedure for your validation data.
+
+_Note:_ The last argument needs to be `false` for classifaction tasks and `true`
+if you want to try RGB regression.
 
 _Note:_ If you compile CN24 with the *CN24_BUILD_GUI* CMake build option,
 you can use the _tensorTool_ utility to view the Tensor Streams. This
