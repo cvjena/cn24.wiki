@@ -1,5 +1,8 @@
 This page collects all the "official" changes to CN24 in chronological order.
 
+**CN24 v2.0.0 (not yet released)**
+
+
 **CN24 v1.3.2**
 * Fixed a bug that prevented loss sampling from working on OpenCL platforms
 
