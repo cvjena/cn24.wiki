@@ -20,7 +20,7 @@ Consider installing clBLAS for high performance training and prediction. Install
 * Mac OS X: Install clBLAS using the [homebrew](http://brew.sh/) package manager: `brew install clblas`
 * Windows: Install a binary release from the [clBLAS GitHub releases page](https://github.com/clMathLibraries/clBLAS/releases).
 
-Note that for all systems except for Mac OS X you have to install the correct OpenCL libraries for your GPU beforehand.
+*Note*: for all systems except for Mac OS X you have to install the correct OpenCL libraries for your GPU beforehand. Windows OpenCL implementations are part of [AMD APP SDK](http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-processing-app-sdk/) and [nVidia CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) respectively.
 
 ## Building CN24
 First, make sure you have all the required dependencies. Then, clone the
