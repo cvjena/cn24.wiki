@@ -1,7 +1,18 @@
 This page collects all the "official" changes to CN24 in chronological order.
 
 **CN24 v2.0.0 (not yet released)**
-
+* Several bug fixes
+* Introducing a compressed TensorStream format
+* Improved GraphViz network structure output
+* Better OpenCL and clBLAS support on Windows
+* Complete statistics overhaul improving data analysis significantly
+    * Modular architecture allowing any component to report data
+    * Added a "set experiment name" command to trainNetwork
+* New layer *InputDownSamplingLayer*
+* New tool *tensorStreamStats*: Reads a TensorStream and displays information on sample distribution between classes
+* New tool *makeCompressedTensorStream*: New variant of *makeTensorStream* that uses compressed TensorStream format
+* New tool *compressTensorStream*: Compresses an existing TensorStream
+* New tool *runBenchmark*: Runs a repeatable benchmark for performance assessment
 
 **CN24 v1.3.2**
 * Fixed a bug that prevented loss sampling from working on OpenCL platforms
@@ -17,7 +28,6 @@ This page collects all the "official" changes to CN24 in chronological order.
 * Debug messages are now suppressed by default
 * Several bug fixes
 * trainNetwork: New command to output network structure as GraphViz file
-* trainNetwork: New command 
 * TensorMath: OpenCL code path now uses clBLAS
 * ConvolutionLayer: Now supports stride, padding and grouping
 
