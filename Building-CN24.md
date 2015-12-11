@@ -13,6 +13,15 @@ used by CN24. All other dependencies are optional. Optional dependencies include
 * _OpenCL_ and _clBLAS_ for GPU acceleration (either both or none!)
 * _GTK+ 3_ for GUI utilities
 
+## Installing clBLAS
+Consider installing clBLAS for high performance training and prediction. Installation is simple:
+
+* Linux: Install boost using your distribution's package manager, then run the included `ci/install_clblas.sh` script.
+* Mac OS X: Install clBLAS using the [homebrew](http://brew.sh/) package manager: `brew install clblas`
+* Windows: Install a binary release from the [clBLAS GitHub releases page](https://github.com/clMathLibraries/clBLAS/releases).
+
+Note that for all systems except for Mac OS X you have to install the correct OpenCL libraries for your GPU beforehand.
+
 ## Building CN24
 First, make sure you have all the required dependencies. Then, clone the
 CN24 repository:
