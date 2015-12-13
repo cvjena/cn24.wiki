@@ -12,6 +12,16 @@ INF [ main(161) ] Enter "help" for information on how to use this program
  >
 ```
 
+## Experimental setup
+CN24 automatically looks for a `csv` folder and writes all statistics to a CSV file while training or testing.
+You can change the name of the file using the `set experiment name` command as follows:
+```
+ > set experiment name=my_first_segmentation
+```
+
+This will create a file `my_first_segmentation.csv` in the `csv` folder. If it doesn't exist, CN24 will not
+write a CSV file.
+
 ## Training and Testing
 To train the network for a number of epochs (one epoch is the number of iterations specified in the network configuration), use the `train` command like this:
 ```
