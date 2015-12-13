@@ -53,29 +53,31 @@ First, collect your training images and labels. Create a file that
 contains one image filename per line. Furthermore, create another file that
 contains one label filename per line, using matching line numbers
 for corresponding image and label files.
-From a shell, run the _makeTensorStream_ utility to convert your
-data to the Tensor Stream format:
+From a shell, run the _makeCompressedTensorStream_ utility to convert your
+data to the compressed TensorStream format:
 ``` bash
-makeTensorStream dataset_config.set imagelist_path images/ labellist_path labels/ DATASET_TRAIN.Tensor false
+makeCompressedTensorStream dataset_config.set imagelist_path images/ labellist_path labels/ DATASET_TRAIN.CTensor false
 ```
 
-This will create a file "DATASET\_TRAIN.Tensor" in the working directory.
+This will create a file "DATASET\_TRAIN.CTensor" in the working directory.
 Repeat this procedure for your validation data.
 
-_Note:_ The last argument needs to be `false` for classifaction tasks and `true`
+_Note:_ The last argument needs to be `false` for classification tasks and `true`
 if you want to try RGB regression.
 
 _Note:_ If you compile CN24 with the *CN24_BUILD_GUI* CMake build option,
 you can use the _tensorTool_ utility to view the Tensor Streams. This
 allows you to verify the import.
 
+_Note:_ If you want to use hybrid training, create your TensorStreams with _makeTensorStream_ instead!
+
 ## 3. Completing the dataset
 CN24 needs to know where to find the Tensor Streams. Add the following
 lines to your dataset configuration file to specify the locations:
 
 ```
-training=~/dataset/DATASET_TRAIN.Tensor
-testing=~/dataset/DATASET_TEST.Tensor
+training=~/dataset/DATASET_TRAIN.CTensor
+testing=~/dataset/DATASET_TEST.CTensor
 ```
 
 Your dataset is now ready for use with CN24!

@@ -8,6 +8,7 @@ This page collects all the "official" changes to CN24 in chronological order.
 * Complete statistics overhaul improving data analysis significantly
     * Modular architecture allowing any component to report data
     * Added a "set experiment name" command to trainNetwork
+    * Improved scripts for experiments
 * New layer *InputDownSamplingLayer*
 * New tool *tensorStreamStats*: Reads a TensorStream and displays information on sample distribution between classes
 * New tool *makeCompressedTensorStream*: New variant of *makeTensorStream* that uses compressed TensorStream format

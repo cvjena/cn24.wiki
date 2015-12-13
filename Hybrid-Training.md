@@ -19,6 +19,9 @@ pbatchsize=48
 ```
 
 ## Limitations
-At this time, not all layer types are supported. Unsupported layers will be ignored by the configuration parser resulting in different network architectures for training and testing. This will lead to unpredictable results. The following layers are currently not supported for hybrid training:
+At this time, not all layer types are supported. Unsupported layers will be ignored by the configuration parser resulting in different network architectures for training and testing. This will lead to unpredictable results. The following features are currently not supported for hybrid training:
 
-* Spatial prior layer
+* Compressed TensorStreams
+* Architectures with strided and padded convolutions
+
+CN24 will not stop you from using those features, but the results are unpredictable.

@@ -10,6 +10,7 @@ environment.
 ## Example
 This is a script that will run smaller and continually larger epochs and save the work in between:
 ```
+set experiment name=my_experiment
 train epochs=5
 test
 save file=epoch_5.Tensor
