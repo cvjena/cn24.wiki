@@ -1,3 +1,5 @@
+## [FAQ](https://github.com/cvjena/cn24/wiki/FAQ)
+
 ## Quickstart Examples
 * [Urban Scene Understanding](https://github.com/cvjena/cn24/wiki/Urban-Scene-Understanding-Example)
 * [Road Detection](https://github.com/cvjena/cn24/wiki/Road-Detection-Example)
@@ -14,6 +16,5 @@
 * [Scripting](https://github.com/cvjena/cn24/wiki/Scripting)
 * [OpenCL Configuration](https://github.com/cvjena/cn24/wiki/OpenCL-Configuration)
 
-## [FAQ](https://github.com/cvjena/cn24/wiki/FAQ)
 ## [Changelog](https://github.com/cvjena/cn24/wiki/Changelog)
 ## [Licensing](https://github.com/cvjena/cn24/blob/master/LICENSE)
