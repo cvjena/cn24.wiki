@@ -1,5 +1,9 @@
 This page collects all the "official" changes to CN24 in chronological order.
 
+**CN24 v2.0.1**
+* Reduced number of compiler warnings significantly
+* runBenchmark: Added random content to data for benchmarks and gradient check
+
 **CN24 v2.0.0**
 * Several bug fixes
 * Introducing a compressed TensorStream format
