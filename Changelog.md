@@ -1,6 +1,6 @@
 This page collects all the "official" changes to CN24 in chronological order.
 
-**CN24 v2.0.3 (not yet released)**
+**CN24 v2.0.2 (not yet released)**
 * Fixed missing layer time measurement facilities
 * classifyImage: Fixed missing spatial prior
 
