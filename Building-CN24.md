@@ -2,9 +2,9 @@
 CN24 uses the CMake cross-platform build system. You need at least version
 2.8 to generate the build files.
 The following compilers are supported for building CN24:
-* GCC >= 4.9 on Linux
+* GCC >= 4.9 on Linux (or >= 4.7 with Boost >= 1.54)
 * Clang >= 3.5 on OS X
-* Visual Studio >= 2013
+* Visual Studio >= 2013 on Windows
 
 Older versions will probably work as long as they support the C++11 features
 used by CN24. All other dependencies are optional. Optional dependencies include:
