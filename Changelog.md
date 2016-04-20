@@ -1,6 +1,15 @@
 This page collects all the "official" changes to CN24 in chronological order.
+**CN24 v2.0.5**
+* Switch to git-flow
+* Preliminary support for jpg/png streaming
 
-**CN24 v2.0.2 (not yet released)**
+**CN24 v2.0.4**
+* Introduced CTest suite to catch errors
+
+**CN24 v2.0.3**
+* Fixed memory corruption issue with AdvancedMaxPoolingLayer and non-square pooling regions
+
+**CN24 v2.0.2**
 * Fixed missing layer time measurement facilities
 * classifyImage: Fixed missing spatial prior
 
