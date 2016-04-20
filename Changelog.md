@@ -1,4 +1,5 @@
 This page collects all the "official" changes to CN24 in chronological order.
+
 **CN24 v2.0.5**
 * Switch to git-flow
 * Preliminary support for jpg/png streaming
