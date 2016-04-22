@@ -9,4 +9,4 @@ $ ./compile-and-test.sh
 This script will compile CN24 and download a sample image from the [eTRIMS](http://www.ipb.uni-bonn.de/projects/etrims/) dataset.
 If everything worked correctly, your should have a file `output3.jpg` in the `build` directory.
 Its contents should look like this:
-![Sample 3](http://clrokr.github.io/clpublic/output3.png)
+![Sample 3](http://cabrust.github.io/clpublic/output3.png)
