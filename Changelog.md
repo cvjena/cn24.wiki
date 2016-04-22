@@ -1,6 +1,12 @@
 This page collects all the "official" changes to CN24 in chronological order.
 
-**CN24 v2.0.5**
+**CN24 3.0.0 (not yet released)**
+* New file format for datasets
+* New file format for networks
+* Support for classifaction tasks
+
+
+**CN24 2.0.5**
 * Switch to git-flow
 * Preliminary support for jpg/png streaming
 
