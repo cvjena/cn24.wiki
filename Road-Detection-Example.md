@@ -7,4 +7,4 @@ $ ./classifyImage kitti_um_road.set kitti.net kitti_pretrained.Tensor sample1.jp
 ```
 
 If everything worked correctly, your output should look like this:
-![Sample 1](http://clrokr.github.io/clpublic/sample1.jpg)
+![Sample 1](http://cabrust.github.io/clpublic/sample1.jpg)
